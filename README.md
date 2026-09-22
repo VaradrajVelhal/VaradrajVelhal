@@ -18,13 +18,18 @@
 
 <br/>
 
-```yaml
-role:     MCA Student @ PCCOE, Pune
-focus:    Secure, scalable, well-tested systems
-stack:    Django REST · React · PostgreSQL · Docker
-seeking:  Backend / Full-Stack Developer role
-fun_fact: 200+ DSA solved · 5⭐ Java on HackerRank
-```
+<div align="center">
+
+![Role](https://img.shields.io/badge/ROLE-MCA_Student_@_PCCOE,_Pune-1DE9B6?style=for-the-badge&labelColor=0D1117)
+![Focus](https://img.shields.io/badge/FOCUS-Secure_·_Scalable_·_Well--Tested-1DE9B6?style=for-the-badge&labelColor=0D1117)
+
+![Stack](https://img.shields.io/badge/STACK-Django_REST_·_React_·_PostgreSQL_·_Docker-8892b0?style=for-the-badge&labelColor=0D1117)
+![Seeking](https://img.shields.io/badge/SEEKING-Backend_/_Full--Stack_Dev_Role-8892b0?style=for-the-badge&labelColor=0D1117)
+
+![DSA](https://img.shields.io/badge/LeetCode-200%2B_Problems-1DE9B6?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0D1117)
+![HackerRank](https://img.shields.io/badge/HackerRank-5★_Gold_in_Java-1DE9B6?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=0D1117)
+
+</div>
 
 <br/>
 
