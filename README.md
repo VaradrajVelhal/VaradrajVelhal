@@ -19,11 +19,11 @@
 <br/>
 
 ```yaml
-role: MCA Student @ Pimpri Chinchwad College of Engineering, Pune
-focus: Secure, scalable, well-tested full-stack systems
-built: 3 production-ready apps — Django REST Framework · React · PostgreSQL · Docker
-seeking: Backend Developer / Full-Stack Developer / Software Engineer role
-fun_fact: 200+ DSA problems solved on LeetCode | 5⭐ Gold Badge in Java on HackerRank
+role:     MCA Student @ PCCOE, Pune
+focus:    Secure, scalable, well-tested systems
+stack:    Django REST · React · PostgreSQL · Docker
+seeking:  Backend / Full-Stack Developer role
+fun_fact: 200+ DSA solved · 5⭐ Java on HackerRank
 ```
 
 <br/>
