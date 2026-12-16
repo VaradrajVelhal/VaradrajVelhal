@@ -1,8 +1,15 @@
-# Varadraj Velhal
+<div align="center">
 
-**Backend-Focused Full Stack Developer | Building AI-Powered Web Systems**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=VARADRAJ%20VELHAL&fontSize=46&fontColor=1DE9B6&animation=twinkling&fontAlignY=40&desc=Backend-Focused%20Full%20Stack%20Developer%20%7C%20Building%20AI-Powered%20Web%20Systems&descAlignY=58&descAlign=50&descColor=8892b0" alt="Varadraj Velhal, Backend-Focused Full Stack Developer building AI-powered web systems" />
 
-[LinkedIn](https://www.linkedin.com/in/varadrajvelhal) · [Email](mailto:varadrajvelhal@gmail.com)
+<img src="https://readme-typing-svg.demolab.com/?lines=%3E+whoami+-%3E+Backend+Developer;%3E+status+-%3E+Building+scalable+REST+APIs;%3E+stack+-%3E+Django+%2B+React+%2B+Docker;%3E+exploring+-%3E+RAG+%2B+Gemini+%2B+ChromaDB;%3E+CET+2025+-%3E+99.58+percentile;%3E+mode+-%3E+Always+Shipping+_&font=Fira+Code&center=true&width=650&height=50&color=1DE9B6&background=00000000&vCenter=true&size=20&pause=1400" alt="Backend developer building REST APIs with Django, React and Docker" />
+
+<a href="https://www.linkedin.com/in/varadrajvelhal"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:varadrajvelhal@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/VaradrajVelhal"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://komarev.com/ghpvc/?username=VaradrajVelhal&label=Profile%20Views&color=1DE9B6&style=for-the-badge" alt="Profile views" />
+
+</div>
 
 ## 🚀 Featured Builds
 
