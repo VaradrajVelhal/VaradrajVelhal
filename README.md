@@ -1,14 +1,8 @@
-<div align="center">
+# Varadraj Velhal
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=VARADRAJ%20VELHAL&fontSize=46&fontColor=1DE9B6&animation=twinkling&fontAlignY=40&desc=Backend-Focused%20Full%20Stack%20Developer%20%7C%20Building%20AI-Powered%20Web%20Systems&descAlignY=58&descAlign=50&descColor=8892b0" alt="Varadraj Velhal, Backend-Focused Full Stack Developer building AI-powered web systems" />
+**Backend-Focused Full Stack Developer | Building AI-Powered Web Systems**
 
-<img src="https://readme-typing-svg.demolab.com/?lines=%3E+whoami+-%3E+Backend+Developer;%3E+status+-%3E+Building+scalable+REST+APIs;%3E+stack+-%3E+Django+%2B+React+%2B+Docker;%3E+exploring+-%3E+RAG+%2B+Gemini+%2B+ChromaDB;%3E+CET+2025+-%3E+99.58+percentile;%3E+mode+-%3E+Always+Shipping+_&font=Fira+Code&center=true&width=650&height=50&color=1DE9B6&background=00000000&vCenter=true&size=20&pause=1400" alt="Backend developer building REST APIs with Django, React and Docker" />
-
-<a href="https://www.linkedin.com/in/varadrajvelhal"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:varadrajvelhal@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=VaradrajVelhal&label=Profile%20Views&color=1DE9B6&style=for-the-badge" alt="Profile views" />
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/varadrajvelhal) · [Email](mailto:varadrajvelhal@gmail.com)
 
 ## 🚀 Featured Builds
 
@@ -46,12 +40,6 @@
 
 ## 🧰 Tech Arsenal
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,django,postgres,react,vite,docker,html,css,tailwind,bootstrap,git,github,vercel,render,postman,vscode&perline=9" alt="Python, Java, Django, PostgreSQL, React, Vite, Docker, HTML, CSS, Tailwind, Bootstrap, Git, GitHub, Vercel, Render, Postman, VS Code" />
-
-</div>
-
 | Area | Skills |
 | --- | --- |
 | ⚙️ **Backend** | Django REST Framework, REST API Design, JWT Auth, RBAC, Custom User Models, Serializers, Middleware |
@@ -59,6 +47,8 @@
 | 🗄️ **Databases** | PostgreSQL schema design, Indexing, Query optimization, N+1 prevention, PostGIS |
 | 🐳 **DevOps** | Docker, Docker Compose, Gunicorn, GitHub Actions, Containerized deployments on Vercel and Render |
 | 🧪 **Testing** | Django TestCase, DRF APIClient, Postman, API validation, Workflow testing |
+| 🧑‍💻 **Languages** | Python, Java, HTML, CSS |
+| 🔧 **Tools** | Git, GitHub, VS Code |
 | 🎨 **Frontend** | React.js (Vite), Tailwind CSS, Bootstrap, Responsive UI |
 
 ## 🏆 Milestones
@@ -80,21 +70,6 @@
 
 Advanced backend architecture · Generative AI and RAG applications · Database optimization and system design · Docker and CI/CD workflows · Data Structures and Algorithms
 
-## 📊 The Numbers
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VaradrajVelhal&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1DE9B6&icon_color=1DE9B6&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaradrajVelhal&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1DE9B6" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com/?user=VaradrajVelhal&theme=tokyonight&hide_border=true&background=0D1117&ring=1DE9B6&fire=1DE9B6&currStreakLabel=1DE9B6" alt="Contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VaradrajVelhal&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=1DE9B6&line=1DE9B6&point=ffffff&area=true" alt="Contribution activity graph" />
-
-<br/>
+---
 
 *"Building things that don't just work, but scale, stay secure, and stay tested."*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" alt="" />
-
-</div>
